@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Mockups | Lavinia Tamang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#10221b; --paper:#f4f1e8; --lime:#c7df6b; --line:#d8dccf; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Manrope",sans-serif; background:#eceae2; color:var(--ink); }
+    header { height:72px; display:flex; align-items:center; justify-content:space-between; padding:0 5vw; background:white; border-bottom:1px solid var(--line); }
+    header a { text-decoration:none; color:inherit; font-size:13px; font-weight:800; }
+    h1 { margin:0; font-size:28px; letter-spacing:-.04em; }
+    main { padding:48px 5vw 80px; }
+    .intro { display:flex; align-items:end; justify-content:space-between; margin-bottom:32px; }
+    .intro h2 { margin:0; font-size:44px; letter-spacing:-.055em; }
+    .intro p { max-width:420px; color:#66736b; line-height:1.6; }
+    .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .mockup { background:white; border:1px solid var(--line); }
+    .mockup-header { display:flex; justify-content:space-between; align-items:center; padding:18px; border-bottom:1px solid var(--line); }
+    .mockup-header strong { font-size:13px; }
+    .mockup-header span { font:10px "DM Mono"; color:#7b867e; }
+    .preview { aspect-ratio:4/3; margin:18px; overflow:hidden; border:1px solid var(--line); position:relative; }
+    .preview a { position:absolute; inset:0; }
+    .p1 { display:grid; grid-template-columns:44% 56%; background:#faf9f5; }
+    .p1-copy { padding:12%; }
+    .p1-copy i { display:block; width:35%; height:5px; background:#b4bcb2; margin-bottom:12%; }
+    .p1-copy b { display:block; width:90%; height:16px; background:var(--ink); margin-bottom:8px; }
+    .p1-copy b:last-of-type { width:68%; }
+    .p1-copy em { display:block; width:60%; height:5px; background:#aeb7af; margin-top:13%; }
+    .p1-map { margin:0; background:radial-gradient(circle at 70% 25%,#c7df6b55,transparent 12%),linear-gradient(145deg,#9aaf91,#4e6c5b); position:relative; }
+    .p1-map::before { content:""; position:absolute; inset:0; background:linear-gradient(31deg,transparent 48%,#ffffff33 49%,transparent 50%) 0 0/44px 44px; }
+    .p1-map::after { content:""; position:absolute; width:8px; height:8px; border:2px solid white; border-radius:50%; background:var(--lime); left:48%; top:48%; }
+    .p2 { background:#13261e; color:white; }
+    .p2-copy { padding:11%; }
+    .p2-copy i { display:block; width:28%; height:5px; background:#c7df6b; margin-bottom:12%; }
+    .p2-copy b { display:block; width:75%; height:16px; background:white; margin-bottom:8px; }
+    .p2-copy b:nth-of-type(2) { width:56%; }
+    .p2-grid { position:absolute; right:8%; bottom:8%; width:38%; height:45%; display:grid; grid-template-columns:repeat(3,1fr); gap:5px; }
+    .p2-grid span { background:rgba(199,223,107,.18); border:1px solid rgba(199,223,107,.35); }
+    .p3 { background:#f7f5ef; }
+    .p3-nav { height:12%; display:flex; align-items:center; gap:5%; padding:0 7%; border-bottom:1px solid #d8dccf; }
+    .p3-nav i { display:block; width:8%; height:4px; background:#9da79f; }
+    .p3-nav i:first-child { width:12%; background:var(--ink); }
+    .p3-hero { padding:8% 7%; }
+    .p3-hero b { display:block; width:48%; height:10px; background:var(--ink); margin:5px 0; }
+    .p3-cards { position:absolute; left:7%; right:7%; bottom:7%; display:grid; grid-template-columns:repeat(3,1fr); gap:5%; height:38%; }
+    .p3-cards span { background:#dde3d4; border:1px solid #ccd3c4; position:relative; }
+    .p3-cards span::after { content:""; position:absolute; left:12%; bottom:12%; width:55%; height:5px; background:#7d897f; }
+    .actions { display:flex; gap:8px; padding:0 18px 18px; }
+    .actions a { flex:1; min-height:40px; display:grid; place-items:center; border:1px solid var(--ink); color:var(--ink); text-decoration:none; font-size:11px; font-weight:800; }
+    .actions a.primary { background:var(--ink); color:white; }
+    @media(max-width:900px) { .gallery { grid-template-columns:1fr; } .intro { align-items:flex-start; flex-direction:column; } }
+  </style>
+</head>
+<body>
+  <header><h1>LT / Design review</h1><a href="index.html">Back to portfolio →</a></header>
+  <main>
+    <div class="intro">
+      <h2>Three visual directions.</h2>
+      <p>Concepts tailored to Lavinia&apos;s geospatial profile. The first direction is implemented in the main portfolio.</p>
+    </div>
+    <section class="gallery">
+      <article class="mockup">
+        <div class="mockup-header"><strong>01 / Cartographic editorial</strong><span>RECOMMENDED</span></div>
+        <div class="preview p1">
+          <div class="p1-copy"><i></i><b></b><b></b><em></em></div><div class="p1-map"></div>
+        </div>
+        <div class="actions"><a class="primary" href="index.html">View live</a><a href="#details">Details</a></div>
+      </article>
+      <article class="mockup">
+        <div class="mockup-header"><strong>02 / Mission control</strong><span>DARK / DATA</span></div>
+        <div class="preview p2">
+          <div class="p2-copy"><i></i><b></b><b></b></div>
+          <div class="p2-grid"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="actions"><a href="#details">Preview</a><a href="#details">Details</a></div>
+      </article>
+      <article class="mockup">
+        <div class="mockup-header"><strong>03 / Modern atlas</strong><span>LIGHT / CLEAN</span></div>
+        <div class="preview p3">
+          <div class="p3-nav"><i></i><i></i><i></i><i></i></div>
+          <div class="p3-hero"><b></b><b></b></div>
+          <div class="p3-cards"><span></span><span></span><span></span></div>
+        </div>
+        <div class="actions"><a href="#details">Preview</a><a href="#details">Details</a></div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
