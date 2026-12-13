@@ -179,6 +179,19 @@ h1 em, h2 em { font-family: Georgia, serif; font-weight: 400; }
 .contact-section > p:not(.kicker) { color:#bbcbbf; margin:0 0 30px; }
 .button-light { margin:auto; background:white; color:var(--ink); border-color:white; }
 .button-light:hover { background:var(--lime); border-color:var(--lime); }
+.contact-page { min-height:calc(100vh - 192px); padding:100px clamp(24px, 10vw, 150px); }
+.contact-page-intro { max-width:790px; margin:0 auto 56px; text-align:center; }
+.contact-page-intro .eyebrow { color:var(--moss); }
+.contact-page-intro h1 { max-width:780px; margin:auto; font-size:clamp(48px, 7vw, 82px); }
+.contact-page-intro .hero-lede { margin:26px auto 0; }
+.contact-options { max-width:1020px; margin:auto; display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+.contact-card { min-height:230px; padding:24px; display:flex; flex-direction:column; align-items:flex-start; border:1px solid var(--line); background:white; transition:transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
+.contact-card:hover { transform:translateY(-4px); border-color:var(--moss); box-shadow:0 12px 30px rgba(16,34,27,.08); }
+.contact-card-index { color:var(--moss); font:10px "DM Mono"; letter-spacing:.12em; }
+.contact-card-title { margin:auto 0 10px; font-size:20px; font-weight:800; letter-spacing:-.03em; }
+.contact-card-value { max-width:100%; overflow-wrap:anywhere; color:#657269; font-size:13px; }
+.contact-card-arrow { align-self:flex-end; margin-top:-20px; font-size:18px; }
+.contact-note { margin:30px auto 0; text-align:center; color:#657269; font:10px "DM Mono"; letter-spacing:.04em; }
 footer { min-height:110px; display:grid; grid-template-columns:1fr 1fr 1fr; align-items:center; padding:0 clamp(24px,5vw,72px); font-size:12px; }
 footer p { text-align:center; color:#7b867e; }
 footer div { justify-self:end; display:flex; gap:24px; font-weight:800; }
@@ -196,6 +209,9 @@ footer div { justify-self:end; display:flex; gap:24px; font-weight:800; }
   .project-grid { grid-template-columns:1fr; }
   .project-featured { grid-column:auto; }
   .capability-grid { grid-template-columns:1fr 1fr; }
+  .contact-page { padding:80px 24px; }
+  .contact-options { grid-template-columns:1fr; max-width:600px; }
+  .contact-card { min-height:180px; }
   footer { grid-template-columns:1fr auto; }
   footer p { display:none; }
 }
@@ -218,5 +234,9 @@ footer div { justify-self:end; display:flex; gap:24px; font-weight:800; }
   .capability-grid { grid-template-columns:1fr; }
   .capability-grid article { min-height:210px; }
   .capability-grid h3 { margin-top:48px; }
+  .contact-page { padding:64px 18px; }
+  .contact-page-intro { margin-bottom:38px; }
+  .contact-page-intro h1 { font-size:48px; }
+  .contact-card { min-height:160px; }
   footer { padding:24px 18px; }
 }
